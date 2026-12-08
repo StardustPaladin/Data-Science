@@ -1,89 +1,51 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Joey Boehner's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Joey Boehner
+Computer Science student and IT Support Technician.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+354 South 1st W, Rexburg, ID 83440
+| (406) 214-0597
+| <a href="mailto:josephsboehner@gmail.com">josephsboehner@gmail.com</a>
 </div>
 
+<div id="webaddress">
+<a href="https://www.linkedin.com/in/joey-boehner-34b7ba3b9/">LinkedIn</a>
+| <a href="https://github.com/StardustPaladin/StardustPaladin">GitHub</a>
+</div>
 
-## Currently
+## Skills
 
-Standing on the shoulders of giants
+Technical Troubleshooting | Problem-Solving | Data Analysis | Team Delegation | Professional Communication | Teamwork
 
-### Specialized in
+## Experience
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+`April 2024 - Present`
+__IT Support Technician__, Brigham Young University-Idaho
 
+- Identified and renamed over 300 devices to meet university IT standards.
+- Troubleshoot technical issues for faculty and students daily.
+- Delegated assignments to technicians to complete multiple projects on schedule.
 
-### Research interests
+`November 2021 - November 2023`
+__Volunteer__, The Church of Jesus Christ of Latter-day Saints
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
+- Distributed food to individuals and families in need through food bank service.
+- Participated in over 50 community service opportunities.
 
+`June 2019 - October 2021`
+__Cashier__, Freddy's Frozen Custard & Steakburgers
+
+- Maintained a clean and safe work environment through daily cleaning tasks.
+- Communicated with kitchen staff and customers to ensure accurate and timely orders.
+- Resolved customer concerns and communication issues professionally.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`January 2024 - Present`
+__Brigham Young University-Idaho__, Rexburg, ID
 
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
-
-
-
-## Awards
-
-`2012`
-President, *Royal Society*, London, UK
-
-Associate, *French Academy of Science*, Paris, France
-
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+- Bachelor of Science in Computer Science (In Progress)
+- Minor in AI Engineering
